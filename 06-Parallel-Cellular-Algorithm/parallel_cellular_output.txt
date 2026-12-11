@@ -1,0 +1,7 @@
+Iteration  20: best f = 1.003e-05
+Iteration  40: best f = 3.425e-06
+Iteration  60: best f = 3.425e-06
+Iteration  80: best f = 3.425e-06
+Iteration 100: best f = 3.425e-06
+Best cell: [0.001151, 0.001449]
+Best value: 3.425218824454613e-06

@@ -1,0 +1,7 @@
+Iteration  20: best length = 344.7696
+Iteration  40: best length = 344.7696
+Iteration  60: best length = 344.7696
+Iteration  80: best length = 344.7696
+Iteration 100: best length = 344.7696
+Best tour: [4, 6, 9, 1, 5, 3, 8, 0, 7, 2, 4]
+Best length: 344.7696

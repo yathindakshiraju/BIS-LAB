@@ -1,0 +1,7 @@
+Generation 10: best f = 0.000124
+Generation 20: best f = 0.000010
+Generation 30: best f = 0.000000
+Generation 40: best f = 0.000000
+Generation 50: best f = 0.000000
+Best solution (x, y): [-4e-06, -0.000204]
+Best value f(x, y): 4e-08

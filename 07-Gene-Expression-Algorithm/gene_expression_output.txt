@@ -1,0 +1,4 @@
+Generation   4: best error = 0
+Best gene: +*1x+x1x1xxx11x
+Expression: ((x * (x + 1)) + 1)
+Error: 0
